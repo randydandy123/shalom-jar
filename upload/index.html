@@ -87,13 +87,13 @@
   </ol>
 
   <table class="plan">
-    <tr><td>1.</td><td>Koji butter pancakes <span class="kind">ready</span></td><td class="when">Sat 28 Nov</td></tr>
+    <tr><td>1.</td><td>Koji butter pancakes <span class="kind">ready</span></td><td class="when">Today, 7 pm NY</td></tr>
     <tr><td>2.</td><td>Fermented latkes <span class="kind">ready</span></td><td class="when">Mon 30 Nov</td></tr>
     <tr class="soon"><td>3.</td><td>Sourdough sufganiyot <span class="kind">coming</span></td><td class="when">Wed 2 Dec</td></tr>
     <tr><td>4.</td><td>How to avoid liquid miso <span class="kind">ready</span></td><td class="when">Thu 3 Dec</td></tr>
     <tr><td>5.</td><td>Why I love cooking for people <span class="kind">ready</span></td><td class="when">Sat 5 Dec</td></tr>
   </table>
-  <p class="note" style="margin-top:-20px;margin-bottom:28px">All five go out at <b class="mono">19:30 Israel time</b>, which is <b class="mono">12:30 New York time</b>. Instagram uses your phone's clock, so pick the one your phone is set to.</p>
+  <p class="note" style="margin-top:-20px;margin-bottom:28px">Today's pancakes go out at <b class="mono">7:00 pm New York time</b> (2:00 am Sunday in Israel). The other four go out at <b class="mono">19:30 Israel time</b>, which is <b class="mono">12:30 New York time</b>. Instagram uses your phone's clock, so pick the one your phone is set to.</p>
 
   <div id="cards"></div>
 
@@ -104,18 +104,14 @@
 const POSTS = [
   {
     id: "pancakes", kind: "Reel · 50 seconds", title: "Koji butter pancakes",
-    day: "Saturday 28 November", thumb: "img/pancakes.jpg",
+    day: "Today, Saturday 28 November", time: "7:00 pm New York time · 2:00 am Sunday, Israel time", thumb: "img/pancakes.jpg",
     links: [
       {t: "Video", s: "SHALOM_006_pancakes-three-days ... .mp4", u: "https://drive.google.com/file/d/1atn8UxnsXP42AE1S4h2Szy4XCuGswZha/view"},
       {t: "Cover", s: "SHALOM_006_pancakes-cover-1080x1920.jpg, IT TAKES 3 DAYS", u: "https://drive.google.com/file/d/1aTosqDP97bglOBgoytRwTI__-jgrb0dF/view"}
     ],
-    caption: `It takes three days to make these pancakes, and I'm not sorry.
+    caption: `It takes 3 days to make the perfect pancakes, and I'm not sorry about it.
 
-Day one, shio koji goes into fresh cream. Day two, the jar sits while the koji ferments it thick. Day three, I whip it until it splits into koji butter and buttermilk.
-
-The buttermilk goes into the batter, the butter goes into the pan and on top. Nothing left over. The koji pulls milky, lactic flavors out of the cream and makes the baking powder work even harder. That's the fluff.
-
-Comment "milk" and I'll send you the full recipe.
+To get the full recipe, comment "milk".
 
 #Pancakes #ShioKoji #Koji #Fermentation #HomeCooking`,
     facts: ["Location: New York, New York.", "Tags: none.", "Cover: the pancakes cover above (Edit cover, Add from camera roll)."]
@@ -127,29 +123,11 @@ Comment "milk" and I'll send you the full recipe.
       {t: "Video", s: "Fermented latkes.mp4", u: "https://drive.google.com/file/d/14S_y8IMqlqXhkpis9CM_gRqoVPFQmONS/view"},
       {t: "Cover", s: "SHALOM_007_fermented-latkes-cover-1080x1920.jpg, FERMENTED LATKES", u: "https://drive.google.com/file/d/1If4IyBt8FukyHLcUNjGm3B6w1m5qNiEb/view"}
     ],
-    caption: `Fermented latkes. Here's the whole thing.
+    caption: `Fermented latkes might be your new favorite latke.
 
-FERMENT THE POTATOES
-Large jar, potatoes, water, salt.
-Clean your potatoes and put them in a sterilized jar. Add water, weigh the whole jar and add 2% of that weight in salt. Let them ferment for 3 to 5 days. Save the brine for thickening soups, sauces and stews.
+To get the full recipe, comment "juice" 🧃
 
-FERMENTED LATKES
-3 fermented potatoes
-3 fresh potatoes
-1 onion
-2 eggs
-3 tbsp flour
-Salt and pepper
-Beef tallow, chicken schmaltz, olive oil or avocado oil
-
-1. Grate the potatoes and onion, then squeeze out as much liquid as you can in a kitchen towel. Keep that liquid for soups and stews.
-2. Mix in the eggs, flour, salt and pepper.
-3. Heat the fat in a pan.
-4. Shape patties with an ice cream scoop or wet hands. 10 minutes in the fridge makes them easier to handle.
-5. Fry until golden and crisp, then let them drain on a rack.
-6. Serve with sour cream and your favorite toppings.
-
-Happy Hanukkah. Comment "juice" and I'll send the recipe to your DMs.
+Happy Hanukkah!
 
 #Latkes #Hanukkah #FermentedPotatoes #Fermentation #HomeCooking`,
     facts: ["Location: New York, New York.", "Tags: none.", "Cover: the latkes cover above (Edit cover, Add from camera roll)."]
@@ -225,12 +203,12 @@ const store = {
 document.getElementById("cards").innerHTML = POSTS.map((p, i) => p.wait ? `
   <section class="card wait" id="c-${p.id}">
     <div class="head"><span class="big">${i+1}.</span><div><h2>${esc(p.title)}</h2><div class="kind">${esc(p.kind)}</div></div></div>
-    <div class="when-box"><b>${esc(p.day)}</b><br>19:30 Israel time · 12:30 New York time</div>
+    <div class="when-box"><b>${esc(p.day)}</b><br>${esc(p.time || "19:30 Israel time · 12:30 New York time")}</div>
     <div class="waitbox">${esc(p.wait)}</div>
   </section>` : `
   <section class="card" id="c-${p.id}">
     <div class="head"><span class="big">${i+1}.</span><div><h2>${esc(p.title)}</h2><div class="kind">${esc(p.kind)}</div></div></div>
-    <div class="when-box"><b>${esc(p.day)}</b><br>19:30 Israel time · 12:30 New York time</div>
+    <div class="when-box"><b>${esc(p.day)}</b><br>${esc(p.time || "19:30 Israel time · 12:30 New York time")}</div>
     <div class="grid">
       <div><img src="${p.thumb}" alt="Cover of ${esc(p.title)}"></div>
       <div>
