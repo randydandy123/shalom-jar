@@ -74,8 +74,8 @@
 <div class="wrap">
 
   <h1>Shalom upload sheet</h1>
-  <div class="tape">5 reels, Hanukkah week</div>
-  <p class="intro">For Gali. Five reels for <b>@shalom_elbert</b>, each scheduled in the Instagram app. Four are ready now. The sufganiyot are still being made, and that card fills in here when they are, at this same link.</p>
+  <div class="tape">Hanukkah latke series, days 2 to 4</div>
+  <p class="intro">For Gali. Three reels for <b>@shalom_elbert</b>, one a night, each scheduled in the Instagram app. All three are ready.</p>
 
   <ol class="steps">
     <li><span class="n">1.</span><span>Open the card's links and save the video and the cover to your phone.</span></li>
@@ -87,13 +87,11 @@
   </ol>
 
   <table class="plan">
-    <tr><td>1.</td><td>Koji butter pancakes <span class="kind">ready</span></td><td class="when">Today, 7 pm NY</td></tr>
-    <tr><td>2.</td><td>Fermented latkes <span class="kind">ready</span></td><td class="when">Mon 30 Nov</td></tr>
-    <tr class="soon"><td>3.</td><td>Sourdough sufganiyot <span class="kind">coming</span></td><td class="when">Wed 2 Dec</td></tr>
-    <tr><td>4.</td><td>How to avoid liquid miso <span class="kind">ready</span></td><td class="when">Thu 3 Dec</td></tr>
-    <tr><td>5.</td><td>Why I love cooking for people <span class="kind">ready</span></td><td class="when">Sat 5 Dec</td></tr>
+    <tr><td>1.</td><td>Day 2: pickle latke <span class="kind">ready</span></td><td class="when">Today, Sat 5 Dec</td></tr>
+    <tr><td>2.</td><td>Day 3: smash latke <span class="kind">ready</span></td><td class="when">Sun 6 Dec</td></tr>
+    <tr><td>3.</td><td>Day 4: tater tots <span class="kind">ready</span></td><td class="when">Mon 7 Dec</td></tr>
   </table>
-  <p class="note" style="margin-top:-20px;margin-bottom:28px">Today's pancakes go out at <b class="mono">7:00 pm New York time</b> (2:00 am Sunday in Israel). The other four go out at <b class="mono">19:30 Israel time</b>, which is <b class="mono">12:30 New York time</b>. Instagram uses your phone's clock, so pick the one your phone is set to.</p>
+  <p class="note" style="margin-top:-20px;margin-bottom:28px">All three go out at <b class="mono">19:30 Israel time</b>, which is <b class="mono">12:30 New York time</b>. Instagram uses your phone's clock, so pick the one your phone is set to.</p>
 
   <div id="cards"></div>
 
@@ -102,96 +100,86 @@
 
 <script>
 const POSTS = [
-  {
-    id: "pancakes", kind: "Reel · 50 seconds", title: "Koji butter pancakes",
-    day: "Today, Saturday 28 November", time: "7:00 pm New York time · 2:00 am Sunday, Israel time", thumb: "img/pancakes.jpg",
-    links: [
-      {t: "Video", s: "SHALOM_006_pancakes-three-days ... .mp4", u: "https://drive.google.com/file/d/1atn8UxnsXP42AE1S4h2Szy4XCuGswZha/view"},
-      {t: "Cover", s: "SHALOM_006_pancakes-cover-1080x1920.jpg, IT TAKES 3 DAYS", u: "https://drive.google.com/file/d/1aTosqDP97bglOBgoytRwTI__-jgrb0dF/view"}
-    ],
-    caption: `It takes 3 days to make the perfect pancakes, and I'm not sorry about it.
-
-To get the full recipe, comment "milk".
-
-#Pancakes #ShioKoji #Koji #Fermentation #HomeCooking`,
-    facts: ["Location: New York, New York.", "Tags: none.", "Cover: the pancakes cover above (Edit cover, Add from camera roll)."]
-  },
-  {
-    id: "latkes", kind: "Reel · 37 seconds", title: "Fermented latkes",
-    day: "Monday 30 November", thumb: "img/latkes.jpg",
-    links: [
-      {t: "Video", s: "Fermented latkes.mp4", u: "https://drive.google.com/file/d/14S_y8IMqlqXhkpis9CM_gRqoVPFQmONS/view"},
-      {t: "Cover", s: "SHALOM_007_fermented-latkes-cover-1080x1920.jpg, FERMENTED LATKES", u: "https://drive.google.com/file/d/1If4IyBt8FukyHLcUNjGm3B6w1m5qNiEb/view"}
-    ],
-    caption: `Fermented latkes might be your new favorite latke.
-
-To get the full recipe, comment "juice" 🧃
-
-Happy Hanukkah!
-
-#Latkes #Hanukkah #FermentedPotatoes #Fermentation #HomeCooking`,
-    facts: ["Location: New York, New York.", "Tags: none.", "Cover: the latkes cover above (Edit cover, Add from camera roll)."]
-  },
-  {
-    id: "sufganiyot", wait: "Not ready yet. Still being made.",
-    kind: "Reel", title: "Sourdough sufganiyot", day: "Wednesday 2 December", thumb: "",
-    links: [], caption: "", facts: []
-  },
-  {
-    id: "miso", kind: "Reel · 58 seconds", title: "How to avoid liquid miso",
-    day: "Thursday 3 December", thumb: "img/miso.jpg",
-    links: [
-      {t: "Video", s: "How to avoid liquid miso.mp4", u: "https://drive.google.com/file/d/1FJN7knc1fRtM-oDcO38LBrz0PEKNpKuu/view"},
-      {t: "Cover", s: "SHALOM_004_liquid-miso-cover-1080x1920.jpg, LIQUID MISO?", u: "https://drive.google.com/file/d/1kq9swh_3ZBqp7jU4uAcYFwitRgt0L5r1/view"}
-    ],
-    caption: `Why is your homemade miso so watery?
-
-Usually it's not the salt. It's how long you cooked your legumes. Koji breaks the beans down and pulls out the water trapped inside them, so if the mix starts out too wet, that water thins out your salt and the wrong bacteria move in.
-
-For chickpeas, I soak them 6 to 8 hours and cook them for about 2. The test: a chickpea should mash under your finger with no resistance, but never turn into mush.
-
-Every legume is different, so start from a trusted recipe by someone who has made miso for years.
-
-This is exactly the kind of thing we talk about in my Fermentation Club. Comment "club" and I'll send you the link.
-
-#Miso #HomemadeMiso #Koji #Fermentation #HomeFermentation`,
-    facts: ["Location: New York, New York.", "Tags: none.", "Cover: the miso cover above (Edit cover, Add from camera roll)."]
-  },
-  {
-    id: "mipo", kind: "Reel · 58 seconds", title: "Why I love cooking for people",
-    day: "Saturday 5 December", thumb: "img/mipo.jpg",
-    links: [
-      {t: "Video", s: "Why I love cooking for people (Ze Mipo).mp4", u: "https://drive.google.com/file/d/1ODEJbiLg_hqc1kWGmmS_GAa4jOHVD2lj/view"},
-      {t: "Cover", s: "SHALOM_005_cooking-for-people-again-cover-1080x1920.jpg, COOKING FOR PEOPLE AGAIN", u: "https://drive.google.com/file/d/1IQ_3eM0TwDk_xRSXdh4_xRHX2B_XQc7r/view"}
-    ],
-    caption: `My Chinese-inspired chicken soup from the Ze Mipo market pop-up. As promised, the recipe. Serves 10.
-
-BROTH
-2.5 kg chicken bones, 1 kg chicken feet, 6 L cold water, 120 g ginger in thick slices, 2 white onions halved with the skin on, 3 black cardamom pods cracked, 1 tsp white peppercorns, 1 tbsp fennel seeds, 3 star anise, about 35 g salt, scallion roots and coriander stems.
-
-1. Char the ginger and onion cut side up at 230°C / 450°F until the edges are black, not brown. That char is your depth.
-2. Bones and feet into the cold water. Bring it up slowly and skim hard for the first 20 minutes.
-3. Add the ginger and onion. Lazy simmer 4 to 5 hours, never a boil, or it goes cloudy. Keep skimming.
-4. Dry-toast the spices, tie them in cheesecloth and add them for the last 90 minutes only.
-5. Scallion roots and coriander stems for the last 30 minutes.
-6. Strain. You should have about 4 L. Salt it slightly under, the balls bring soy.
-
-CHICKEN BALLS (about 65)
-1.5 kg ground chicken thigh, 45 g potato starch, 1.5 tsp baking soda, 60 g green onion finely chopped, 20 g grated garlic, 20 g grated ginger, 45 ml soy sauce, 3 g ground white pepper, 10 g salt, 100 ml ice-cold water.
-
-1. Beat everything but the water for 3 to 5 minutes, adding the ice water a splash at a time, until sticky and stretchy. That's the bounce.
-2. Cook one test ball and fix the salt now.
-3. Rest 30 minutes in the fridge, then roll 25 g balls with wet hands.
-4. Simmer gently in water, not the broth, for 7 minutes.
-
-TO SERVE
-6 balls per warm bowl, 350 ml hot broth over them, spring onion and coriander on top, and a tablespoon of Sichuan chili crisp.
-
-Follow me for more of this.
-
-#ChickenSoup #ChickenMeatballs #Broth #SoupSeason #HomeCooking`,
-    facts: ["Location: New York, New York.", "Tags: none.", "The caption is long on purpose: it is the soup recipe the video promises. It fits Instagram's limit.", "Cover: the cooking for people cover above (Edit cover, Add from camera roll)."]
-  }
+ {
+  "id": "hanukkah-day2",
+  "kind": "Reel · 47 seconds",
+  "title": "Hanukkah day 2: pickle latke",
+  "day": "Today, Saturday 5 December",
+  "thumb": "img/day2-pickle.jpg",
+  "links": [
+   {
+    "t": "Video",
+    "s": "Hanukkah day 2 - pickle latke (bite).mp4",
+    "u": "https://drive.google.com/file/d/1Ft7NNVxkflOXN71wjkzdlxW-1BjKIPIM/view"
+   },
+   {
+    "t": "Cover",
+    "s": "Hanukkah day 2 - pickle latke cover.jpg",
+    "u": "https://drive.google.com/file/d/1IrPFDyefk6t7QXc4ExmQD_jV3fQoDW_t/view"
+   }
+  ],
+  "caption": "Pickles upgrade everything. Sorry, classic latke.\n\nTo get the fermented latke recipe, comment \"juice\" 🧃\n\nHappy Hanukkah!\n\n#Latkes #Hanukkah #Pickles #Fermentation #HomeCooking",
+  "facts": [
+   "Location: New York, New York.",
+   "Tags: none.",
+   "The music is already in the video. Don't add a song in the app.",
+   "Cover: the pickle latke cover above (Edit cover, Add from camera roll)."
+  ]
+ },
+ {
+  "id": "hanukkah-day3",
+  "kind": "Reel · 36 seconds",
+  "title": "Hanukkah day 3: smash latke",
+  "day": "Sunday 6 December",
+  "thumb": "img/day3-smash.jpg",
+  "links": [
+   {
+    "t": "Video",
+    "s": "Hanukkah day 3 - smash latke (burger).mp4",
+    "u": "https://drive.google.com/file/d/1BeDi8MTiks6cMvpTC02_2P6slhhJH8pY/view"
+   },
+   {
+    "t": "Cover",
+    "s": "Hanukkah day 3 - smash latke cover.jpg",
+    "u": "https://drive.google.com/file/d/1Benh5fjOdhb4v5yprdzWGsTHisJqkwuh/view"
+   }
+  ],
+  "caption": "You don't need fries when the bun is a latke.\n\nTo get the fermented latke recipe, comment \"juice\" 🧃\n\nHappy Hanukkah!\n\n#Latkes #Hanukkah #SmashBurger #Fermentation #HomeCooking",
+  "facts": [
+   "Location: New York, New York.",
+   "Tags: none.",
+   "Use the (burger) video. The folder has other versions of day 3; this is the one.",
+   "The music is already in the video. Don't add a song in the app.",
+   "Cover: the smash latke cover above (Edit cover, Add from camera roll)."
+  ]
+ },
+ {
+  "id": "hanukkah-day4",
+  "kind": "Reel · 39 seconds",
+  "title": "Hanukkah day 4: tater tots",
+  "day": "Monday 7 December",
+  "thumb": "img/day4-tots.jpg",
+  "links": [
+   {
+    "t": "Video",
+    "s": "Hanukkah day 4 - tater tots.mp4",
+    "u": "https://drive.google.com/file/d/1ulUhvnDuINqIcuWbubV66QoLr9m8o1vl/view"
+   },
+   {
+    "t": "Cover",
+    "s": "Hanukkah day 4 - tater tots cover.jpg",
+    "u": "https://drive.google.com/file/d/1z40cZ9EkWCTWqwDHsijuy6776PA6tgQE/view"
+   }
+  ],
+  "caption": "Latkes' small bro. Same jar, way more crunch.\n\nFERMENTED POTATO TATER TOTS\n1. Take the fermented potatoes from the jar and squeeze them dry.\n2. Cook them slowly in beef fat until they turn see-through.\n3. Drain, season, add a little cornstarch and knead until it holds.\n4. Roll every tot by hand and freeze them. Don't skip the freezing: it keeps them crunchy outside and soft in the middle.\n5. Fry until golden, then straight into a paper bag with furikake, the Japanese seaweed and sesame seasoning. Fold it and shake.\n\nFERMENTED SOUR CREAM RANCH\nMy fermented sour cream with garlic confit and a lot of black pepper.\n\nTo get the fermented potato recipe, comment \"juice\" 🧃\n\nHappy Hanukkah!\n\n#TaterTots #Hanukkah #FermentedPotatoes #Fermentation #HomeCooking",
+  "facts": [
+   "Location: New York, New York.",
+   "Tags: none.",
+   "The caption is long on purpose: the video says the recipe is in the caption.",
+   "The music is already in the video. Don't add a song in the app.",
+   "Cover: the tater tots cover above (Edit cover, Add from camera roll)."
+  ]
+ }
 ];
 
 const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
